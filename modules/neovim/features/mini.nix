@@ -85,8 +85,9 @@
       specs.mini-pairs = {
         data = pkgs.vimPlugins.mini-pairs;
         config = /* lua */ ''
-          -- NOTE: "<" is paired in TypeScript buffers only - see
-          -- after/ftplugin/typescript.lua
+          -- NOTE: "<" is paired in TypeScript and Rust buffers only, and Rust
+          -- also overrides "'" so that lifetimes are not paired - see
+          -- after/ftplugin/typescript.lua and after/ftplugin/rust.lua
           require("mini.pairs").setup {}
         '';
       };
