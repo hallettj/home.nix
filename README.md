@@ -1,5 +1,8 @@
 # Jesse's NixOS config and dot files
 
+> [!IMPORTANT]
+> **This repository has moved** to [https://tangled.org/sitr.us/dotfiles](https://tangled.org/sitr.us/dotfiles)
+
 This is the my personal computer configuration repo. I manage my dot files here,
 plus installed packages and various settings.
 Configuration is almost entirely managed via [NixOS][] extended with the [Home
